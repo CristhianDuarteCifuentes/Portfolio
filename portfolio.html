@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Académico | Cristhian Duarte</title>
+    <style>
+        :root {
+            --primary: #2b6cb0;
+            --dark: #1a202c;
+            --text: #2d3748;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --border: #e2e8f0;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background-color: var(--bg);
+            padding-bottom: 60px;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header / Cover */
+        header {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+            border-bottom: 5px solid var(--primary);
+            margin-bottom: 40px;
+        }
+        header h1 { font-size: 2.5rem; margin-bottom: 10px; letter-spacing: 1px; }
+        header p { color: #cbd5e0; font-size: 1.2rem; }
+        .institution { margin-top: 10px; font-size: 1rem; color: #a0aec0; font-weight: bold; }
+
+        /* Sections */
+        section { margin-bottom: 40px; background: var(--white); padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px solid var(--border); }
+        h2 { font-size: 1.8rem; color: var(--dark); margin-bottom: 20px; border-bottom: 2px solid var(--primary); padding-bottom: 8px; }
+        p { margin-bottom: 15px; text-align: justify; }
+        ul { margin-bottom: 15px; padding-left: 20px; }
+        li { margin-bottom: 8px; }
+
+        /* Tables */
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; background: var(--white); }
+        th { background-color: var(--primary); color: var(--white); font-weight: 600; padding: 12px; text-align: left; border: 1px solid var(--border); }
+        td { padding: 12px; border: 1px solid var(--border); vertical-align: top; font-size: 0.95rem; }
+        tr:nth-child(even) td { background-color: #f7fafc; }
+
+        /* Project Cards */
+        .project-box { background-color: #f8fafc; border-left: 4px solid var(--primary); padding: 20px; border-radius: 0 6px 6px 0; margin-top: 15px; }
+        .project-title { font-size: 1.3rem; font-weight: bold; color: var(--primary); margin-bottom: 10px; }
+        
+        /* Footer */
+        footer { text-align: center; color: #718096; font-size: 0.9rem; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>PORTFOLIO ACADÉMICO</h1>
+            <p>Administración de Sistemas Informáticos en Red (ASIR) — 1º Curso</p>
+            <div class="institution">Colegio Tajamar</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="presentacion">
+            <h2>1. Presentación y Objetivos</h2>
+            <p>Mi nombre es <strong>Cristhian Duarte Cifuentes</strong>, estudiante de primer año del ciclo formativo de Grado Superior en <strong>Administración de Sistemas Informáticos en Red (ASIR)</strong>. Este portfolio académico recopila de manera técnica e integrada los hitos de aprendizaje y proyectos de ingeniería de infraestructura desarrollados a lo largo de este año lectivo.</p>
+            <p>El objetivo principal es demostrar la asimilación práctica de competencias en el diseño de infraestructuras de telecomunicaciones de red locales, planificación del cableado estructurado, equipamiento de centros de datos y el modelado físico y relacional de sistemas gestores de bases de datos, siempre bajo un riguroso cumplimiento de los estándares de la industria y la normativa de seguridad.</p>
+        </section>
+
+        <section id="competencias">
+            <h2>2. Matriz de Competencias Técnicas (Hard Skills)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 25%;">Área Tecnológica</th>
+                        <th style="width: 55%;">Tecnologías, Estándares y Herramientas</th>
+                        <th style="width: 20%;">Nivel Técnico</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Planificación de Redes (PAR)</strong></td>
+                        <td>Diseño de cableado estructurado, despliegue de redes LAN, tecnologías de conmutación y enrutamiento, dimensionamiento de centros de datos (Racks MC/HC/IC).</td>
+                        <td>Intermedio (Diseño)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Bases de Datos (GBD)</strong></td>
+                        <td>Modelado conceptual Entidad-Relación, pasaje a tablas estructuradas, normalización avanzada (1FN, 2FN, 3FN), optimización de rendimiento.</td>
+                        <td>Intermedio (Diseño e Implementación)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Lenguajes de Marcas (LMSGI)</strong></td>
+                        <td>Estructuración y maquetación web con HTML5 y CSS.</td>
+                        <td>Intermedio</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Sistemas Operativos (ISO)</strong></td>
+                        <td>Linux (Ubuntu Server, Debian), Windows Server 2022. Gestión de Active Directory, SSH, Permisos ACL, cuotas y almacenamiento.</td>
+                        <td>Intermedio / Avanzado</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="proyectos">
+            <h2>3. Proyectos y Prácticas Destacadas</h2>
+            <div class="project-box">
+                <div class="project-title">Módulo: Planificación y Administración de Redes (PAR)</div>
+                <p><strong>Proyecto de Infraestructura Física:</strong> Consultoría y Despliegue de Red Estructurada Corporativa para "Innova Marketing Solutions" (Sede El Faro, Valencia).</p>
+                <p><em>Descripción:</em> Planificación completa de una red local de alta conectividad y escalabilidad (+25%) distribuida en dos plantas operativas ("La Brújula" - Hub Creativo en Planta 1 y "El Ancla" - Centro Ejecutivo en Planta 3), soportando cargas multimedia pesadas mediante la instalación y certificación de un total de 310 puntos de voz y datos.</p>
+                <ul>
+                    <li><strong>Cableado Horizontal:</strong> Despliegue de 13.018,50 metros de cobre Categoría 6A S/FTP con cubierta de seguridad LSZH (cumplimiento estricto contra incendios UNE-EN 60332-1-2 y cero halógenos). Instalación perimetral vista en canaleta industrial de doble compartimento en la Planta 1, y oculta mediante falso techo en la Planta 3.</li>
+                    <li><strong>Backbone de Fibra Óptica:</strong> Interconexión vertical a través del patinillo de telecomunicaciones empleando Fibra Multimodo OM4 de 12 hilos, dimensionada para transferencias de 40 Gbps / 100 Gbps, incluyendo bucles de reserva en los extremos.</li>
+                    <li><strong>Diseño de Centros de Datos (Racks):</strong> Arquitectura basada en tres nodos: Armario MC (Planta 1, 42U) como núcleo principal, Armario HC (Planta 1, 15U) para dar soporte local de baja latencia a producción, y Armario IC (Planta 3, 22U Acoustic) insonorizado para oficinas con switches PoE+ para telefonía IP. Todos con SAIs de Ion-Litio.</li>
+                    <li><strong>Certificación:</strong> Plan de auditoría final de las 310 tomas mediante equipos Fluke bajo el estándar TIA-606-B y rendimiento ANSI/TIA-568-C.2.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="metodologia">
+            <h2>4. Metodología de Trabajo y Estándares</h2>
+            <p>En el entorno de la administración de sistemas, la teoría cobra sentido cuando se enfrenta a situaciones de error en producción o laboratorios avanzados. Mi metodología aplicada consta de los siguientes pilares:</p>
+            <ul>
+                <li><strong>Aislamiento del Problema:</strong> Uso intensivo de herramientas de diagnóstico como el visor de eventos de Windows, revisión sistemática de logs en Linux (<code>journalctl</code>, <code>/var/log/</code>) y análisis de tramas de red vía Wireshark.</li>
+                <li><strong>Seguridad por Defecto:</strong> Aplicación del principio del menor privilegio en la asignación de permisos de archivos, políticas de grupo (GPOs) y accesos de red.</li>
+                <li><strong>Seguridad de Materiales:</strong> Registro exhaustivo de cada cambio arquitectural en archivos de texto permitiendo la replicabilidad exacta de los despliegues.</li>
+            </ul>
+        </section>
+
+        <section id="conclusion">
+            <h2>5. Conclusión y Proyección hacia 2º de ASIR</h2>
+            <p>Este primer curso ha asentado las bases físicas y lógicas que gobiernan las arquitecturas de red corporativas. He aprendido a valorar la importancia del diseño del hardware, las topologías físicas y la planificación estratégica.</p>
+            <p>De cara al segundo año, mi objetivo se centra en elevar este diseño físico hacia capas lógicas avanzadas: administración de servicios de red en servidores (DNS, DHCP, Web, Mail) y securización perimetral avanzada.</p>
+        </section>
+        
+        <footer>
+            <p>&copy; 2026 - Cristhian Duarte Cifuentes.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
